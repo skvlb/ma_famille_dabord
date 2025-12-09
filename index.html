@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Famille d'Abord - L'Excellence</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Glass Header -->
+    <header class="glass-header">
+        <a href="index.html"
+            style="font-weight: 800; font-size: 1.4rem; color: var(--color-primary); letter-spacing: -0.5px;">
+            Ma Famille d'Abord<span style="color: var(--color-secondary);">.</span>
+        </a>
+        <nav class="desktop-only" style="display: flex; gap: 2rem;">
+            <a href="about.html" style="font-weight: 500;">La Crèche</a>
+            <a href="availability.html" style="font-weight: 500;">Disponibilités</a>
+            <a href="activities.html" style="font-weight: 500;">Ateliers</a>
+        </nav>
+        <a href="family-space.html" class="btn btn-secondary" style="padding: 10px 24px; font-size: 0.9rem;">Espace
+            Parents</a>
+    </header>
+
+    <!-- Immersive 3D Hero -->
+    <section class="hero-section">
+        <div class="hero-blob"></div>
+        <div class="container"
+            style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-lg); align-items: center; position: relative; z-index: 1;">
+            <div class="hero-text">
+                <span
+                    style="text-transform: uppercase; font-weight: 700; color: var(--color-secondary); letter-spacing: 2px; font-size: 0.8rem; margin-bottom: 15px; display: block;">Crèche
+                    Nouvelle Génération</span>
+                <h1>Penser la crèche <br><span
+                        style="background: var(--grad-secondary); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">de
+                        demain, aujourd'hui.</span></h1>
+                <p style="font-size: 1.25rem; margin: 30px 0; color: #555; max-width: 90%;">Un écosystème bienveillant,
+                    flexible et connecté pour l'épanouissement de votre enfant et votre sérénité.</p>
+                <div style="display: flex; gap: 15px;">
+                    <a href="register.html" class="btn btn-primary">Pré-inscription <span
+                            style="margin-left: 8px;">→</span></a>
+                    <a href="about.html" class="btn btn-outline"
+                        style="border: none; background: rgba(255,255,255,0.5);">Découvrir notre vision</a>
+                </div>
+
+                <!-- Trust Badges -->
+                <div style="margin-top: 40px; display: flex; align-items: center; gap: 20px; opacity: 0.8;">
+                    <div style="display: flex; -space-x: 10px;">
+                        <!-- Avatars placeholder -->
+                        <div
+                            style="width: 40px; height: 40px; background: #ddd; border-radius: 50%; border: 2px solid white;">
+                        </div>
+                        <div
+                            style="width: 40px; height: 40px; background: #ccc; border-radius: 50%; border: 2px solid white; margin-left: -15px;">
+                        </div>
+                        <div
+                            style="width: 40px; height: 40px; background: #bbb; border-radius: 50%; border: 2px solid white; margin-left: -15px;">
+                        </div>
+                    </div>
+                    <span style="font-weight: 600; font-size: 0.9rem;">+250 Familles nous font confiance</span>
+                </div>
+            </div>
+
+            <div class="hero-visual perspective-container">
+                <!-- 3D Card Composition -->
+                <div class="hero-card-3d glass-panel"
+                    style="padding: 30px; height: 500px; position: relative; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden;">
+                    <div
+                        style="background: url('https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=2070&auto=format&fit=crop') center/cover; position: absolute; top:0; left:0; width: 100%; height: 100%; opacity: 0.1; z-index: -1;">
+                    </div>
+
+                    <div style="display: flex; justify-content: space-between;">
+                        <span
+                            style="background: white; padding: 5px 15px; border-radius: 20px; font-weight: 700; font-size: 0.8rem; color: var(--color-primary);">LIVE
+                            STATUS</span>
+                        <div
+                            style="width: 12px; height: 12px; background: #4CAF50; border-radius: 50%; box-shadow: 0 0 10px #4CAF50;">
+                        </div>
+                    </div>
+
+                    <div style="text-align: center;">
+                        <h3 style="font-size: 2rem; margin-bottom: 10px;">Caleb, 2 ans</h3>
+                        <p>En pleine activité d'éveil musical</p>
+                    </div>
+
+                    <div class="glass-panel"
+                        style="background: rgba(255,255,255,0.8); padding: 15px; border-radius: var(--radius-sm);">
+                        <div
+                            style="display: flex; justify-content: space-between; font-size: 0.9rem; font-weight: 600;">
+                            <span>Prochain repas</span>
+                            <span>12:00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bento Grid Features -->
+    <section>
+        <div class="container">
+            <h2 class="text-center" style="margin-bottom: var(--spacing-lg);">Tout ce dont vous avez besoin. <br><span
+                    style="color: var(--color-text-light);">Et bien plus encore.</span></h2>
+
+            <div class="bento-grid">
+                <!-- Large Item: Flexibility -->
+                <div class="bento-item bento-col-8" style="background: var(--color-primary); color: white;">
+                    <span style="font-size: 3rem; margin-bottom: 10px;">🕰️</span>
+                    <h3>Flexibilité Totale</h3>
+                    <p style="color: rgba(255,255,255,0.8); margin-top: 10px;">Accueil régulier, occasionnel ou
+                        d'urgence. Réservez une place en quelques clics via notre app.</p>
+                    <img src="#" alt="App Mockup"
+                        style="margin-top: 20px; height: 200px; background: rgba(255,255,255,0.1); border-radius: var(--radius-sm);">
+                </div>
+
+                <!-- Small Item: Team -->
+                <div class="bento-item bento-col-4" style="background: white;">
+                    <div class="stat-number">100%</div>
+                    <h3>Diplômés</h3>
+                    <p>Une équipe d'experts passionnés (EJE, Auxiliaires).</p>
+                </div>
+
+                <!-- Small Item: Digital -->
+                <div class="bento-item bento-col-4">
+                    <h3>100% Digital</h3>
+                    <p>Zéro papier. Tout se passe sur votre espace dédié.</p>
+                </div>
+
+                <!-- Large Item: Activities -->
+                <div class="bento-item bento-col-8"
+                    style="background: linear-gradient(135deg, #FF9A9E 0%, #FECFEF 99%, #FECFEF 100%);">
+                    <div style="display: flex; justify-content: space-between; align-items: end;">
+                        <div>
+                            <h3>Pédagogie Active</h3>
+                            <p>Montessori & Reggio Emilia inspirés.</p>
+                        </div>
+                        <button class="btn btn-white"
+                            style="background: white; color: var(--color-primary);">Découvrir</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Switcher Section (Family / Partner) -->
+    <section class="text-center">
+        <div class="container">
+            <div class="toggle-capsule">
+                <button class="toggle-btn active" onclick="switchView('parents', this)">Pour les Familles</button>
+                <button class="toggle-btn" onclick="switchView('partners', this)">Pour les Entreprises</button>
+            </div>
+
+            <div id="parents" class="glass-panel" style="padding: 40px; max-width: 800px; margin: 0 auto;">
+                <h3 style="margin-bottom: 20px;">L'esprit tranquille.</h3>
+                <p>Suivez la journée de votre enfant, recevez des photos et gérez vos factures en toute simplicité.</p>
+                <img src="#" alt="Dashboard Parents"
+                    style="width: 100%; height: 300px; background: #eee; border-radius: var(--radius-md); margin-top: 30px;">
+            </div>
+
+            <div id="partners" class="glass-panel"
+                style="padding: 40px; max-width: 800px; margin: 0 auto; display: none;">
+                <h3 style="margin-bottom: 20px;">Un atout RH majeur.</h3>
+                <p>Réservez des berceaux pour vos collaborateurs et renforcez votre marque employeur.</p>
+                <img src="#" alt="Dashboard Entreprise"
+                    style="width: 100%; height: 300px; background: #e0e0ff; border-radius: var(--radius-md); margin-top: 30px;">
+            </div>
+        </div>
+    </section>
+
+    <footer style="margin-top: 100px; padding-bottom: 50px; text-align: center; color: var(--color-text-light);">
+        <p>Ma Famille d'Abord © 2024</p>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+    <script>
+        function switchView(id, btn) {
+            document.getElementById('parents').style.display = 'none';
+            document.getElementById('partners').style.display = 'none';
+            document.getElementById(id).style.display = 'block';
+
+            document.querySelectorAll('.toggle-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disponibilités - Ma Famille d'Abord</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="glass-header">
+        <a href="index.html"
+            style="font-weight: 800; font-size: 1.4rem; color: var(--color-primary); letter-spacing: -0.5px;">
+            Ma Famille d'Abord<span style="color: var(--color-secondary);">.</span>
+        </a>
+        <nav class="desktop-only" style="display: flex; gap: 2rem;">
+            <a href="about.html" style="font-weight: 500;">La Crèche</a>
+            <a href="availability.html" style="font-weight: 600; color: var(--color-primary);">Disponibilités</a>
+            <a href="activities.html" style="font-weight: 500;">Ateliers</a>
+        </nav>
+        <a href="register.html" class="btn btn-secondary" style="padding: 10px 24px; font-size: 0.9rem;">Espace
+            Parents</a>
+    </header>
+
+    <main class="page-offset">
+        <section class="text-center">
+            <div class="container">
+                <span
+                    style="text-transform: uppercase; letter-spacing: 2px; color: var(--color-secondary); font-weight: 700;">Temps
+                    Réel</span>
+                <h1 style="margin-top: 10px; margin-bottom: var(--spacing-lg);">Trouvez votre <br><span
+                        style="background: var(--grad-secondary); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">place
+                        idéale.</span></h1>
+
+                <div class="bento-grid">
+                    <!-- Bébés -->
+                    <div class="bento-item bento-col-4 status-card-modern">
+                        <div class="status-indicator-modern dot-red">🔒</div>
+                        <h2 style="font-size: 1.5rem;">Bébés</h2>
+                        <p style="color: #888; margin-bottom: 20px;">2.5 - 12 mois</p>
+                        <div
+                            style="background: #f44336; color: white; padding: 10px; border-radius: var(--radius-full); font-weight: 600; font-size: 0.9rem;">
+                            Complet</div>
+                    </div>
+
+                    <!-- Moyens -->
+                    <div class="bento-item bento-col-4 status-card-modern"
+                        style="border-color: var(--color-secondary);">
+                        <div class="status-indicator-modern dot-orange">⚡</div>
+                        <h2 style="font-size: 1.5rem;">Moyens</h2>
+                        <p style="color: #888; margin-bottom: 20px;">12 - 24 mois</p>
+                        <div
+                            style="background: #ff9800; color: white; padding: 10px; border-radius: var(--radius-full); font-weight: 600; font-size: 0.9rem;">
+                            1 Place Restante</div>
+                        <a href="register.html"
+                            style="position: absolute; bottom: 0; left: 0; width: 100%; height: 100%; z-index: 10;"></a>
+                    </div>
+
+                    <!-- Grands -->
+                    <div class="bento-item bento-col-4 status-card-modern">
+                        <div class="status-indicator-modern dot-green">✨</div>
+                        <h2 style="font-size: 1.5rem;">Grands</h2>
+                        <p style="color: #888; margin-bottom: 20px;">24 mois - 3 ans</p>
+                        <div
+                            style="background: #4caf50; color: white; padding: 10px; border-radius: var(--radius-full); font-weight: 600; font-size: 0.9rem;">
+                            Disponibles</div>
+                        <a href="register.html"
+                            style="position: absolute; bottom: 0; left: 0; width: 100%; height: 100%; z-index: 10;"></a>
+                    </div>
+                </div>
+
+                <div class="glass-panel"
+                    style="margin-top: var(--spacing-xl); padding: 40px; display: inline-block; max-width: 600px;">
+                    <h3 style="margin-bottom: 10px;">Pas de place disponible ?</h3>
+                    <p style="margin-bottom: 20px; color: #666;">Inscrivez-vous sur notre liste d'attente prioritaire.
+                    </p>
+                    <a href="register.html" class="btn btn-outline">Rejoindre la liste</a>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

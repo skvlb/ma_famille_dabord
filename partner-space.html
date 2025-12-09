@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espace Partenaires - Ma Famille d'Abord</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Simple Header -->
+    <header style="background: white; padding: 1rem 0; box-shadow: var(--shadow-soft);">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+            <div style="font-weight: 700; font-size: 1.5rem; color: var(--color-primary);">
+                <a href="index.html">Ma Famille d'Abord</a> <span
+                    style="font-weight: 400; font-size: 1rem; color: #666;">| Entreprises</span>
+            </div>
+            <a href="index.html" class="btn btn-outline" style="font-size: 0.9rem;">Retour au site</a>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: var(--spacing-xl);">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto var(--spacing-lg) auto;">
+            <h1 style="color: var(--color-primary); margin-bottom: var(--spacing-sm);">Gérez vos réservations de
+                berceaux</h1>
+            <p style="font-size: 1.2rem; color: var(--color-text-light);">Un espace dédié aux entreprises, mairies et
+                partenaires pour faciliter la qualité de vie de vos collaborateurs.</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-lg);">
+            <!-- Login / Access -->
+            <div
+                style="background: white; padding: var(--spacing-lg); border-radius: var(--radius-lg); box-shadow: var(--shadow-card);">
+                <h2 style="color: var(--color-primary); margin-bottom: var(--spacing-md);">Accès Partenaire</h2>
+                <form>
+                    <div style="margin-bottom: var(--spacing-md);">
+                        <label style="display: block; margin-bottom: 5px;">Email professionnel</label>
+                        <input type="email" placeholder="contact@entreprise.com"
+                            style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: var(--radius-sm);">
+                    </div>
+                    <div style="margin-bottom: var(--spacing-md);">
+                        <label style="display: block; margin-bottom: 5px;">Code d'accès</label>
+                        <input type="password" placeholder="••••••••"
+                            style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: var(--radius-sm);">
+                    </div>
+                    <button type="button" class="btn btn-primary" style="width: 100%;">Se connecter</button>
+                    <p style="margin-top: 10px; font-size: 0.9rem; text-align: center;"><a href="#"
+                            style="text-decoration: underline;">Mot de passe oublié ?</a></p>
+                </form>
+            </div>
+
+            <!-- Info / Benefits -->
+            <div style="display: flex; flex-direction: column; justify-content: center;">
+                <div style="margin-bottom: var(--spacing-md);">
+                    <h3 style="color: var(--color-secondary); margin-bottom: 5px;">Documents Contractuels</h3>
+                    <p>Accédez à tous vos contrats et factures centralisés en un seul endroit.</p>
+                </div>
+                <div style="margin-bottom: var(--spacing-md);">
+                    <h3 style="color: var(--color-secondary); margin-bottom: 5px;">Suivi des Berceaux</h3>
+                    <p>Visualisez en temps réel l'occupation des places réservées par votre entreprise.</p>
+                </div>
+                <div
+                    style="background: var(--color-soft); padding: var(--spacing-md); border-radius: var(--radius-md);">
+                    <strong>Vous n'êtes pas encore partenaire ?</strong>
+                    <p style="margin: 10px 0;">Offrez une place en crèche à vos salariés : un atout RH majeur !</p>
+                    <a href="#" class="btn btn-secondary">Demander une brochure</a>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

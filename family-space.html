@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espace Famille - Ma Famille d'Abord</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pixel-widget.css">
+</head>
+
+<body>
+    <aside class="sidebar-glass">
+        <a href="index.html"
+            style="font-weight: 800; font-size: 1.2rem; color: var(--color-primary); margin-bottom: 40px; display: block;">
+            Ma Famille d'Abord<span style="color: var(--color-secondary);">.</span>
+        </a>
+
+        <nav style="flex: 1;">
+            <a href="index.html" class="nav-item active">🏠 Accueil</a>
+            <a href="#live-nursery" class="nav-item" style="color: #e91e63; font-weight: 700;">🔴 LIVE</a>
+            <a href="#" class="nav-item">📸 Photos</a>
+            <a href="#" class="nav-item">📅 Planning</a>
+            <a href="#" class="nav-item">💬 Messages <span
+                    style="background: var(--color-secondary); color: white; border-radius: 10px; font-size: 0.7rem; padding: 2px 6px; margin-left: auto;">2</span></a>
+            <a href="#" class="nav-item">📄 Factures</a>
+        </nav>
+
+        <a href="index.html" style="color: #999; font-size: 0.9rem; display: flex; gap: 10px; padding: 10px;">🚪
+            Déconnexion</a>
+    </aside>
+
+    <main class="main-dash">
+        <header style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px;">
+            <div>
+                <h1
+                    style="font-size: 2rem; margin-bottom: 5px; background: none; -webkit-text-fill-color: initial; color: var(--color-primary);">
+                    Bonjour Sophie !</h1>
+                <p>Voici ce qui se passe pour Léo aujourd'hui.</p>
+            </div>
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <div style="text-align: right;">
+                    <strong>Dupont Family</strong>
+                    <div style="font-size: 0.8rem; color: #888;">Premium Plan</div>
+                </div>
+                <div style="width: 50px; height: 50px; background: var(--grad-secondary); border-radius: 50%;"></div>
+            </div>
+        </header>
+
+        <!-- Masonry / Grid -->
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+            <!-- Main Feed -->
+            <div class="dash-card" style="grid-column: span 2;">
+                <h2 style="font-size: 1.2rem; margin-bottom: 20px;">Fil d'actualité</h2>
+                <div id="live-nursery"
+                    style="display: flex; gap: 15px; align-items: start; margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+                    <div style="width: 40px; height: 40px; background: #eee; border-radius: 50%;"></div>
+                    <div style="flex: 1;">
+                        <strong>Sarah (Éducatrice)</strong> <span style="color: #999; font-size: 0.8rem;">• 10:30</span>
+                        <p style="margin-top: 5px; margin-bottom: 15px;">En direct : <strong>Léo fait une
+                                sieste</strong> 💤</p>
+
+                        <!-- Embedded Pixel Nursery -->
+                        <div class="nursery-container">
+                            <div class="nursery-bg"></div>
+                            <div class="pixel-baby-container">
+                                <div class="sims-cursor" style="color: #2196F3;">▼</div>
+                                <img src="assets/baby-final.png" class="pixel-baby" id="baby-sprite" alt="Baby">
+                            </div>
+                            <!-- Status Overlay -->
+                            <div class="status-overlay">
+                                <span>😴 Sieste en cours...</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Another Post -->
+                <div style="display: flex; gap: 15px; align-items: start;">
+                    <div style="width: 40px; height: 40px; background: #eee; border-radius: 50%;"></div>
+                    <div>
+                        <strong>Sarah (Éducatrice)</strong> <span style="color: #999; font-size: 0.8rem;">• 09:15</span>
+                        <p style="margin-top: 5px;">Matinée comptines et musique !</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Side Widgets -->
+            <div style="display: flex; flex-direction: column; gap: 20px;">
+                <div class="dash-card" style="background: var(--color-primary); color: white;">
+                    <h3 style="margin-bottom: 10px;">Facture du mois</h3>
+                    <div style="font-size: 2.5rem; font-weight: 700; margin-bottom: 10px;">450€</div>
+                    <button class="btn btn-white"
+                        style="width: 100%; background: white; color: var(--color-primary); border-radius: var(--radius-sm); padding: 10px;">Payer
+                        maintenant</button>
+                </div>
+
+                <div class="dash-card">
+                    <h3 style="margin-bottom: 10px;">Prochain Repas</h3>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                        <span>🥗 Entrée</span>
+                        <strong>Carottes</strong>
+                    </div>
+                    <div style="display: flex; justify-content: space-between;">
+                        <span>🍗 Plat</span>
+                        <strong>Poulet / Riz</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Passive random animation loop to simulate "Live" behavior
+        const babySprite = document.getElementById('baby-sprite');
+        const simsCursor = document.querySelector('.sims-cursor');
+        const statusText = document.querySelector('.status-overlay span');
+        const statusLabel = document.querySelector('p strong');
+
+        const states = [
+            { name: "Léo joue !", icon: "🧸", anim: "happy-jump 1s infinite", color: "#FFC107", opacity: 1 },
+            { name: "Léo fait une sieste", icon: "💤", anim: "idle-bob 3s infinite ease-in-out", color: "#2196F3", opacity: 0.8 },
+            { name: "Léo mange", icon: "🍎", anim: "idle-bob 0.5s infinite", color: "#F44336", opacity: 1 }
+        ];
+
+        function changeState() {
+            // Randomly pick a state
+            const state = states[Math.floor(Math.random() * states.length)];
+
+            // Update UI
+            if (statusLabel) statusLabel.innerText = state.name;
+            if (statusText) statusText.innerText = state.icon + " " + state.name;
+
+            // Update Animation
+            babySprite.style.animation = 'none';
+            babySprite.offsetHeight; /* trigger reflow */
+            babySprite.style.animation = state.anim;
+            babySprite.style.opacity = state.opacity;
+            simsCursor.style.color = state.color;
+        }
+
+        // Change state every 10 seconds to simulate real-time updates
+        setInterval(changeState, 10000);
+    </script>
+</body>
+
+</html>

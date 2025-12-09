@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - Ma Famille d'Abord</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="glass-header">
+        <a href="index.html"
+            style="font-weight: 800; font-size: 1.4rem; color: var(--color-primary); letter-spacing: -0.5px;">
+            Ma Famille d'Abord<span style="color: var(--color-secondary);">.</span>
+        </a>
+        <a href="about.html" style="font-weight: 500;">La Crèche</a>
+        <a href="availability.html" style="font-weight: 500;">Disponibilités</a>
+        <a href="activities.html" style="font-weight: 500;">Ateliers</a>
+        </nav>
+        <div style="width: 100px;"></div>
+    </header>
+
+    <main class="page-offset">
+        <section>
+            <div class="container">
+                <div class="text-center" style="margin-bottom: 40px;">
+                    <h1>Commençons l'aventure.</h1>
+                    <p>Pré-inscription simple et rapide.</p>
+                </div>
+
+                <div class="form-glass">
+                    <div class="step-indicator">
+                        <div class="step active"></div>
+                        <div class="step"></div>
+                        <div class="step"></div>
+                    </div>
+
+                    <form>
+                        <h3 style="margin-bottom: 20px;">À propos de vous</h3>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                            <div>
+                                <label>Nom</label>
+                                <input type="text" placeholder="Dupont">
+                            </div>
+                            <div>
+                                <label>Prénom</label>
+                                <input type="text" placeholder="Jean">
+                            </div>
+                        </div>
+
+                        <label>Email</label>
+                        <input type="email" placeholder="jean.dupont@email.com">
+
+                        <h3 style="margin: 20px 0;">Votre Enfant</h3>
+                        <label>Nom de l'enfant</label>
+                        <input type="text" placeholder="Léo">
+
+                        <div style="margin-top: 30px; display: flex; justify-content: flex-end;">
+                            <button type="button" class="btn btn-primary" style="width: 100%;">Continuer <span
+                                    style="margin-left: 10px;">→</span></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
